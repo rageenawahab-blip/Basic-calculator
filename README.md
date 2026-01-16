@@ -24,10 +24,31 @@ Medium: 1.8rem (9-12 characters)
 
 Small: 1.3rem (13+ characters)
 
-*Built With
+🛠️ Built With
 
-1.HTML5: Semantic structure.
+HTML5: Semantic structure.
 
-2.CSS3: Custom properties (variables), CSS Grid, and Flexbox.
+CSS3: Custom properties (variables), CSS Grid, and Flexbox.
 
-3.JavaScript: ES6+ syntax, Event Listeners, and Error Handling.
+JavaScript: ES6+ syntax, Event Listeners, and Error Handling.
+
+🚀 Getting Started
+
+Clone the repository:
+
+git clone [https://github.com/rageenawahab-blip/Basic-calculator](https://github.com/rageenawahab-blip/Basic-calculator)
+
+
+Open index.html in your browser.
+
+⌨️ Keyboard Shortcuts
+
+0-9 / . : Input numbers and decimals
+
++ - * / % squareroot : Mathematical operators
+git branch -M main
+Enter  = : Calculate result
+
+Backspace : Delete last character
+
+Escape : All Clear (MC)
