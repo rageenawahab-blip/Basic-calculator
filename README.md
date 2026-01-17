@@ -46,7 +46,7 @@ Open index.html in your browser.
 0-9 / . : Input numbers and decimals
 
 + - * / % squareroot : Mathematical operators
-git branch -M main
+
 Enter  = : Calculate result
 
 Backspace : Delete last character
